@@ -2,10 +2,13 @@
 
 # Bhavik Joshi
 
-**Full Stack Developer** • Building with Next.js, PostgreSQL & C
+**Full Stack Developer • Indore, India**
 
-[![Portfolio](https://img.shields.io/badge/bhavikk.me-000?style=flat&logo=vercel&logoColor=white)](https://bhavikk.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]([https://linkedin.com/in//bhavik-joshi-6811a9290/])
+Building cool applications with Next.js, Python, Rust & PostgreSQL.
+
+[![Portfolio](https://img.shields.io/badge/bhavikjoshi.me-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bhavikjoshi.me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavik-joshi-6811a9290/)
+[![X](https://img.shields.io/badge/Bhavik__kkk-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Bhavik_kkk)
 
 </div>
 
